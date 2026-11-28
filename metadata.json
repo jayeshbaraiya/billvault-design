@@ -1,0 +1,8 @@
+{
+  "name": "Billvault - Smart Billing Software",
+  "description": "Windows desktop billing software for Indian businesses to manage invoices, inventory, customers, and payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
